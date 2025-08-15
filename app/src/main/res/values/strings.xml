@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Magic Radio</string>
+    <string name="channel_name">Magic Radio General Notifications</string>
+    <string name="notification_header_title">Magic Radio | Broadcasting</string>
+
+    <string name="privacy_policy_url">https://www.centerforworldnetworking.org/privacy.html</string>
+    <string name="terms_url">https://www.centerforworldnetworking.org/privacy.html</string>
+    <string name="permission_notification_rationale">Magic Radio needs notification permission to show playback controls when the app is in background.</string>
+    <string name="network_error_message">Internet connection is required to stream radio. Please check your connection and try again.</string>
+    <string name="play_pause">Play or Pause Radio</string>
+    <string name="loading_message">Loading...</string>
+    <string name="connecting">Connecting...</string>
+    
+    <!-- App Store Metadata -->
+    <string name="app_description">Magic Radio - Your favorite radio station streaming live music 24/7</string>
+    <string name="app_short_description">Live radio streaming app</string>
+    <string name="developer_name">Black Fruit Apps</string>
+    <string name="developer_email">support@cfwn.org</string>
+    <string name="version_name">2.0</string>
+    
+    <!-- Version 2.0 Features -->
+    <string name="version_2_features">✨ Completely redesigned with modern Android architecture\n🎵 Improved audio streaming quality\n📱 Enhanced notification controls\n🔒 Better security and privacy\n⚡ Faster app performance</string>
+</resources>

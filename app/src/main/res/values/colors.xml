@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#008577</color>
+    <color name="colorPrimaryDark">#964c80</color>
+    <color name="colorAccent">#D81B60</color>
+    <color name="magic_radio_title">#004ba0</color>
+    <color name="background">#c87aaf</color>
+    
+    <!-- Material Design 3 colors -->
+    <color name="primary">#004ba0</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="secondary">#964c80</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#000000</color>
+    <color name="on_surface_variant">#666666</color>
+</resources>
